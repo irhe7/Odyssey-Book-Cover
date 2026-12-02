@@ -1,0 +1,122 @@
+
+body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background-color: #d8dee3;
+    }
+    .book-cover {
+      position: relative;
+      width: 460px;
+      height: 700px;
+      background-color: #178c9c;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      border-radius: 2px 6px 6px 2px;
+    }
+    .header-area {
+      padding: 22px 18px 14px 22px;
+      text-align: center;
+      z-index: 2;
+    }
+    .title {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 300;
+      font-size: 30px;
+      line-height: 2.05;
+      letter-spacing: 0.8px;
+      color: #dfe9e6;
+      margin: 0 0 6px 0;
+      text-transform: uppercase;
+      transform: scaleY(1.08);
+    }
+    .translator {
+      font-family: 'Oswald', sans-serif;
+      font-weight: 500;
+      font-size: 16.5px;
+      letter-spacing: 0.4px;
+      color: #131c1e;
+      margin: 0 0 6px 0;
+    }
+    .translator span {
+      text-transform: uppercase;
+    }
+    .publisher {
+      font-family: 'PT Sans Narrow', sans-serif;
+      font-weight: 200;
+      font-size: 12px;
+      letter-spacing: 0.3px;
+      color: #131c1e;
+      margin: 0;
+    }
+      .wave-container {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
+    .wave-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 2rem;
+      color: #f4f1ea;
+      font-family: sans-serif;
+    }
+    .wave-row-odd {
+      animation: drift-right 6s linear infinite;
+    }
+    .wave-row-even {
+      animation: drift-left 7.5s linear infinite;
+    }
+    @keyframes drift-right {
+      0%   { transform: translate(0, 0); }
+      50%  { transform: translate(20px, -1.5px); }
+      100% { transform: translate(40px, 0); }
+    }
+    @keyframes drift-left {
+      0%   { transform: translate(0, 0); }
+      50%  { transform: translate(-20px, 1.5px); }
+      100% { transform: translate(-40px, 0); }
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      padding: 2rem;
+      color: #f4f1ea;
+      font-family: sans-serif;
+    }
+    .odyssey-ship {
+      position: absolute;
+      right: 18%;
+      top: 45%;
+      width: 160px; 
+      z-index: 2;
+      pointer-events: none;
+      animation: ship-bob 4.5s ease-in-out infinite;
+    }
+    @keyframes ship-bob {
+      0%, 100% {
+        transform: translateY(0px) rotate(-2deg);
+      }
+      50% {
+        transform: translateY(-8px) rotate(2.5deg);
+      }
+    }
+    .content {
+      position: relative;
+      z-index: 3;
+      padding: 2rem;
+      color: #f4f1ea;
+      font-family: sans-serif;
+    }
